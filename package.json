@@ -37,8 +37,7 @@
   "logseq": {
     "id": "logseq-qmd",
     "title": "QMD Search",
-    "icon": "./icon.png",
-    "main": true
+    "icon": "./icon.png"
   },
   "dependencies": {
     "@logseq/libs": "^0.0.17"
