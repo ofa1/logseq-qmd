@@ -1,0 +1,58 @@
+{
+  "name": "logseq-qmd",
+  "version": "0.1.0",
+  "description": "Hybrid BM25 + vector + LLM-rerank search for Logseq, powered by qmd. Exposes results via MCP with block-level graph metadata.",
+  "main": "dist/index.html",
+  "files": ["dist", "index.html", "README.md", "LICENSE"],
+  "scripts": {
+    "dev": "vite build --watch --mode development && cp index.html dist/index.html",
+    "build": "vite build && cp index.html dist/index.html",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint src --ext .ts,.tsx",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "package": "npm run build && zip -r logseq-qmd.zip dist icon.png package.json README.md LICENSE"
+  },
+  "keywords": [
+    "logseq",
+    "logseq-plugin",
+    "qmd",
+    "semantic-search",
+    "bm25",
+    "hybrid-search",
+    "mcp",
+    "ai-agents",
+    "knowledge-graph"
+  ],
+  "author": "Omair Ahmed <omair@ofa1.dev>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ofa1/logseq-qmd.git"
+  },
+  "bugs": {
+    "url": "https://github.com/ofa1/logseq-qmd/issues"
+  },
+  "homepage": "https://github.com/ofa1/logseq-qmd#readme",
+  "logseq": {
+    "id": "logseq-qmd",
+    "title": "QMD Search",
+    "icon": "./icon.png",
+    "main": true
+  },
+  "dependencies": {
+    "@logseq/libs": "^0.0.17"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "@typescript-eslint/eslint-plugin": "^8.0.0",
+    "@typescript-eslint/parser": "^8.0.0",
+    "eslint": "^9.0.0",
+    "typescript": "^5.6.0",
+    "vite": "^6.0.0",
+    "vitest": "^2.1.0"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

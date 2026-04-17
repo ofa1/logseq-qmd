@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <rect width="128" height="128" rx="22" fill="#1e1e2e"/>
+  <circle cx="52" cy="52" r="28" fill="none" stroke="#89b4fa" stroke-width="7"/>
+  <line x1="73" y1="73" x2="100" y2="100" stroke="#89b4fa" stroke-width="8" stroke-linecap="round"/>
+  <text x="64" y="117" font-family="-apple-system, system-ui, sans-serif" font-size="22" font-weight="700" fill="#cdd6f4" text-anchor="middle">qmd</text>
+</svg>
